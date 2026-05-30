@@ -1,0 +1,10 @@
+{
+  "name": "ticket-system-root",
+  "version": "1.0.0",
+  "description": "Sistema de Registro de Tickets de Soporte Interno",
+  "scripts": {
+    "start": "cd backend && node server.js",
+    "build": "cd frontend && npm install && npm run build",
+    "install-all": "cd backend && npm install && cd ../frontend && npm install"
+  }
+}
